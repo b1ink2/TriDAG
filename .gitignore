@@ -1,0 +1,10 @@
+data/
+venv/
+__pycache__/
+*.pyc
+*.log
+results*.json
+tmp/
+nohup.out
+*.tar.gz
+.DS_Store
